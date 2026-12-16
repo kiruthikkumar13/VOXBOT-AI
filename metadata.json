@@ -1,0 +1,6 @@
+{
+  "name": "VOXBOT AI",
+  "description": "Intelligent Voice-Controlled Robot Car control platform with a custom rule-based NLP engine, FastAPI backend, ESP32 HTTP polling protocol, API key authentication, SQLite logging, and hardware simulation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
